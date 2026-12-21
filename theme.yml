@@ -1,8 +1,8 @@
 ---
 summary:
-  name: HTXUI
+  name: Pragmatism
   author: witon
-  info: Darker gray paper, lower glare
+  info: Pragmatic gray paper, low glare
 colors:
   PRIMARY1:   0x101010
   PRIMARY2:   0x908C80

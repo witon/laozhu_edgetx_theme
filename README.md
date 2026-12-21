@@ -1,15 +1,15 @@
-# HTXUI
+# Pragmatism
 
-EdgeTX 彩屏主题，灰纸色底、黑字，对比度压低，没有渐变。
+EdgeTX 彩屏主题。名字取自实用主义（Pragmatism）：灰纸色底、黑字，对比度压低，没有渐变，优先看得清、用得久。
 
 面向 320×240 彩屏，例如 RadioMaster GX10。
 
 ## 安装
 
 1. 把遥控器连到电脑，打开 SD 卡。
-2. 在 `/THEMES/` 下新建文件夹 `htxui`。
+2. 在 `/THEMES/` 下新建文件夹 `pragmatism`。
 3. 把本仓库里的文件复制进去。
-4. 安全弹出后，在遥控器上打开 Themes，选择 **HTXUI**，长按后选 Set Active。
+4. 安全弹出后，在遥控器上打开 Themes，选择 **Pragmatism**，长按后选 Set Active。
 
 ## 文件
 
