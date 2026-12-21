@@ -1,0 +1,19 @@
+---
+summary:
+  name: HC Dark
+  author: witon
+  info: High contrast, few colors, no gradients
+colors:
+  PRIMARY1:   0xF8FCF8
+  PRIMARY2:   0x00E4F8
+  PRIMARY3:   0x788488
+  SECONDARY1: 0x000000
+  SECONDARY2: 0x101418
+  SECONDARY3: 0x080C10
+  FOCUS:      0xF8FCF8
+  EDIT:       0xF8FCF8
+  ACTIVE:     0x005868
+  WARNING:    0xF80000
+  DISABLED:   0x788488
+  QM_BG:      0x000000
+  QM_FG:      0xF8FCF8
