@@ -1,0 +1,19 @@
+---
+summary:
+  name: HTXUI
+  author: witon
+  info: Darker gray paper, lower glare
+colors:
+  PRIMARY1:   0x101010
+  PRIMARY2:   0x908C80
+  PRIMARY3:   0x201C18
+  SECONDARY1: 0x202020
+  SECONDARY2: 0x807C70
+  SECONDARY3: 0x908C80
+  FOCUS:      0x101010
+  EDIT:       0x101010
+  ACTIVE:     0x807C70
+  WARNING:    0x500000
+  DISABLED:   0x201C18
+  QM_BG:      0x908C80
+  QM_FG:      0x101010
